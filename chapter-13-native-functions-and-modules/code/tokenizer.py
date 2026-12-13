@@ -61,6 +61,10 @@ patterns = [
     (r"break\b", "break"),
     (r"continue\b", "continue"),
 
+    # ===== FINAL PROJECT: list compehensions =====
+    (r"for\b", "for"),
+    (r"in\b", "in"),
+
     # ===== CHAPTER 12: update an existing lexical binding =====
     (r"set\b", "set"),
 
